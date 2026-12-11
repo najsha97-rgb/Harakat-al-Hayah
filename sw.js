@@ -1,4 +1,4 @@
-const CACHE_NAME = 'strategi-gerakan-v3-polish-drawer';
+const CACHE_NAME = 'strategi-gerakan-v4-title';
 const CORE_ASSETS = [
   './',
   './index.html',

@@ -2867,7 +2867,7 @@
       `;
     }).join('') + `
       <div class="quiz-nav-footer">
-        <span>Jumlah Keseluruhan Siri Strategi Gerakan</span>
+        <span>Jumlah Keseluruhan Siri Strategi Gerakan Kehidupan</span>
         <strong>${allStats.correct} / ${allStats.total} (${allStats.pct}%)</strong>
       </div>
     `;
@@ -3154,7 +3154,7 @@
           <div class="scholar-subline">${escHtml(s.field)}</div>
           <p><strong>Karya Rujukan:</strong> ${formatRichSnippet(s.mainWorks)}</p>
           <p>${formatRichSnippet(s.bio)}</p>
-          <div class="scholar-contrib"><strong>Ketokohan &amp; Sumbangan dalam Siri Strategi Gerakan:</strong> ${formatRichSnippet(s.contribution)}</div>
+          <div class="scholar-contrib"><strong>Ketokohan &amp; Sumbangan dalam Siri Strategi Gerakan Kehidupan:</strong> ${formatRichSnippet(s.contribution)}</div>
         </article>
       `).join('') || '<div class="empty-state">Tiada tokoh ulama sepadan dengan carian anda.</div>';
       return;
