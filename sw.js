@@ -1,4 +1,4 @@
-const CACHE_NAME = 'strategi-gerakan-v4-title-tts3';
+const CACHE_NAME = 'strategi-gerakan-v4-title-tts5';
 const CORE_ASSETS = [
   './',
   './index.html',
